@@ -1,0 +1,13 @@
+# 图片文件（生成物，不提交）
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+
+# 缓存/临时文件
+*.pyc
+__pycache__/
+*.log
+*.flag
+.ready.flag
